@@ -7,7 +7,7 @@
 
 # Awesome AI Workflows
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/) ![Recipes](https://img.shields.io/badge/recipes-150-8a5a44) ![CI-verified](https://img.shields.io/badge/CI--verified-138-2f855a) [![FlowStacks](https://img.shields.io/badge/browse-flowstacks.xyz-8a5a44)](https://flowstacks.xyz) [![r/WebAfterAI](https://img.shields.io/badge/r%2FWebAfterAI-11K%20online-FF4500?logo=reddit&logoColor=white)](https://reddit.com/r/WebAfterAI)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/) ![Recipes](https://img.shields.io/badge/recipes-151-8a5a44) ![CI-verified](https://img.shields.io/badge/CI--verified-138-2f855a) [![FlowStacks](https://img.shields.io/badge/browse-flowstacks.xyz-8a5a44)](https://flowstacks.xyz) [![r/WebAfterAI](https://img.shields.io/badge/r%2FWebAfterAI-11K%20online-FF4500?logo=reddit&logoColor=white)](https://reddit.com/r/WebAfterAI)
 
 <img src="assets/verify-demo.gif" alt="A recipe breaks upstream and the CI-verified badge drops automatically" width="82%" />
 
@@ -209,6 +209,7 @@ Why "verified" is the whole point: AI recipes rot fast. Models change, flags bre
 - [LibreChat + Fable 5: Show It a Screenshot or a PDF](https://flowstacks.xyz/workflows/librechat-fable5-vision-chat) - Run a private, self-hosted ChatGPT-style app where you drop in an image or document and let Claude Fable 5 read it. `✓ CI-verified`. Stack: LibreChat.
 - [OpenMontage: run a full AI video pipeline with zero paid APIs](https://flowstacks.xyz/workflows/openmontage-free-video-pipeline) - Wire OpenMontage's scripting-to-composition pipeline using only free sources (Piper TTS for narration, Archive.org/NASA/Wikimedia for footage, Pexels for images) so you pay nothing for the orchestration layer, and validate the pipeline config before you run it. `✓ CI-verified`. Stack: OpenMontage.
 - [Swap to a cheap image model, but guard the cases it loses](https://flowstacks.xyz/workflows/image-gen-cheap-swap-with-text-guard) - Default image generation to a cheap model for general scenes, while proving the cases the premium model dominates (text in the frame, charts, precise layout) are still routed to it, so the swap saves money without quietly degrading the work that has words in it. `✓ CI-verified`. Stack: Wan (Alibaba).
+- [Cutwise: Auto-cut and review a short creator video](https://flowstacks.xyz/workflows/cutwise-auto-cut-and-review-creator-video) - Make a first cut of an original recording, then review retained speech and save the edited MP4. `author-tested`. Stack: Cutwise.
 
 ## Tools indexed
 
@@ -257,6 +258,7 @@ The tools these workflows are built on. Maintainers: if your tool is listed and 
 - [Cognee](https://www.cognee.ai) - Used in 1 workflow.
 - [Context7](https://context7.com) - Used in 1 workflow.
 - [Crawl4AI](https://crawl4ai.com) - Used in 1 workflow.
+- [Cutwise](https://usecutwise.com/) - Used in 1 workflow.
 - [DeepWiki](https://deepwiki.com) - Used in 1 workflow.
 - [Docusaurus](https://docusaurus.io) - Used in 1 workflow.
 - [DSPy](https://github.com/stanfordnlp/dspy) - Used in 1 workflow.
