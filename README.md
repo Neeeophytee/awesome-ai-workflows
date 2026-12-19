@@ -172,6 +172,7 @@ Why "verified" is the whole point: AI recipes rot fast. Models change, flags bre
 - [Chat with a CSV, but pin a known-answer guardrail so a wrong query cannot pass](https://flowstacks.xyz/workflows/chat-your-csv-known-answer-guardrail) - Ask a CSV or dataframe questions in plain English with PandasAI, but wrap it in a deterministic known-answer check so a confident-but-wrong generated query is caught instead of trusted. `✓ CI-verified`.
 - [Self-hosting the open-source stack? Prove your backup actually restores before you need it](https://flowstacks.xyz/workflows/prove-your-backup-actually-restores) - Make the one self-hosting discipline that matters a machine check: back up your database, destroy the live copy, restore from the backup, and assert the restored data matches the original exactly, so you find a broken backup in CI instead of at 2am. `✓ CI-verified`.
 - [Mastra: stop on incomplete private soccer moneyline outcome sets](https://flowstacks.xyz/workflows/private-soccer-moneyline-shape-gate-mastra) - Run a deterministic two-step Mastra workflow that checks supplied soccer moneyline response shapes for one home, away, and Draw outcome before any downstream private analysis, without treating runtime success as data completeness or a betting recommendation. `author-tested`. Stack: Mastra, ParlayAPI.
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, qualification, booking, CRM sync, and operational QA with human approval gates.
 
 ## Local Inference
 
