@@ -148,6 +148,7 @@ Why "verified" is the whole point: AI recipes rot fast. Models change, flags bre
 - [STEM source → reviewable LaTeX notes with a sandboxed compile gate](https://flowstacks.xyz/workflows/stem-source-to-verified-latex-notes) - Turn user-selected STEM references into source-tagged LaTeX study material while keeping installs and compilation opt-in, preserving discrepancies, and independently proving that every pinned upstream template compiles in Tectonic's untrusted mode. `✓ CI-verified`. Stack: stem-notes, Claude Code, Tectonic.
 - [Arcmira + n8n: a bounded YouTube transcript source shortlist](https://flowstacks.xyz/workflows/arcmira-youtube-transcript-source-shortlist) - Find up to three timestamped spoken passages in Arcmira's indexed YouTube material, preserve coverage caveats, and reject unsafe links before editorial review. `✓ CI-verified`. Stack: n8n, Arcmira.
 - [Hermes + NotebookLM "Second Brain"](https://flowstacks.xyz/workflows/hermes-notebooklm-second-brain) - Pair Hermes with NotebookLM to build a self-researching, self-teaching knowledge system. `author-tested`. Stack: Hermes Agent, NotebookLM, Obsidian. Replaces Perplexity Pro.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Automation
 
