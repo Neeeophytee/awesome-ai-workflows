@@ -7,7 +7,7 @@
 
 # Awesome AI Workflows
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/) ![Recipes](https://img.shields.io/badge/recipes-152-8a5a44) ![CI-verified](https://img.shields.io/badge/CI--verified-139-2f855a) [![FlowStacks](https://img.shields.io/badge/browse-flowstacks.xyz-8a5a44)](https://flowstacks.xyz) [![r/WebAfterAI](https://img.shields.io/badge/r%2FWebAfterAI-11K%20online-FF4500?logo=reddit&logoColor=white)](https://reddit.com/r/WebAfterAI)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/) ![Recipes](https://img.shields.io/badge/recipes-155-8a5a44) ![CI-verified](https://img.shields.io/badge/CI--verified-142-2f855a) [![FlowStacks](https://img.shields.io/badge/browse-flowstacks.xyz-8a5a44)](https://flowstacks.xyz) [![r/WebAfterAI](https://img.shields.io/badge/r%2FWebAfterAI-11K%20online-FF4500?logo=reddit&logoColor=white)](https://reddit.com/r/WebAfterAI)
 
 <img src="assets/verify-demo.gif" alt="A recipe breaks upstream and the CI-verified badge drops automatically" width="82%" />
 
@@ -19,7 +19,7 @@ Like it? **Star the repo** so other builders can find workflows that actually st
 
 </div>
 
-A curated index of AI workflows that real builders actually run: agent harnesses, local-inference setups, RAG pipelines, coding-agent recipes, and automations. Most lists hand you code that worked _once_; every recipe here links to a page that shows whether it still works, and 139 of them are checked by CI on every change, not by hand.
+A curated index of AI workflows that real builders actually run: agent harnesses, local-inference setups, RAG pipelines, coding-agent recipes, and automations. Most lists hand you code that worked _once_; every recipe here links to a page that shows whether it still works, and 142 of them are checked by CI on every change, not by hand.
 
 Why "verified" is the whole point: AI recipes rot fast. Models change, flags break, packages move. A recipe that ran six months ago is a coin flip today. So we wire the deterministic parts of each recipe into CI, and when a step breaks, the badge drops.
 
@@ -139,6 +139,8 @@ Why "verified" is the whole point: AI recipes rot fast. Models change, flags bre
 
 ## Research
 
+- [CiteRepair MCP: Validate an llms.txt draft](https://flowstacks.xyz/workflows/citerepair-mcp-validate-llms-txt-draft) - Read a sample citation gap and validate a draft with a placeholder rejection check. `✓ CI-verified`. Stack: CiteRepair.
+- [Instaseer: Check Instagram format counts before drafting a brief](https://flowstacks.xyz/workflows/instaseer-instagram-benchmark-format-check) - Recount the public 120-post benchmark and retain the source windows. `✓ CI-verified`. Stack: Instaseer.
 - [Health Vietnam MCP: Verify BMI calculations with synthetic inputs](https://flowstacks.xyz/workflows/health-vietnam-mcp-synthetic-bmi-methodology) - Check keyless MCP setup, adult BMI and energy-estimate arithmetic, and the corresponding methodology links on fictional data. `✓ CI-verified`. Stack: Health Vietnam MCP.
 - [Obsidian × MCPVault: The Decision Journal](https://flowstacks.xyz/workflows/mcpvault-decision-journal) - Log decisions with frontmatter, let Claude update the outcome safely, and read the patterns each quarter. `✓ CI-verified`. Stack: Obsidian, MCPVault, Claude Desktop.
 - [Fabric + Fable 5: Get Through Your Reading Pile](https://flowstacks.xyz/workflows/fabric-fable5-reading-patterns) - Pipe any article, video transcript, or document into a prebuilt Fabric pattern and have Fable 5 summarize, extract, or analyze it in one line. `✓ CI-verified`. Stack: Fabric.
@@ -206,6 +208,7 @@ Why "verified" is the whole point: AI recipes rot fast. Models change, flags bre
 
 ## Content
 
+- [imgs-ai: Preflight a product shot before animating it](https://flowstacks.xyz/workflows/imgs-ai-product-shot-video-preflight) - Check still and video settings against the public model catalog before requesting quotes. `✓ CI-verified`. Stack: imgs-ai.
 - [Postiz: Plan and Schedule a Week of Social Posts](https://flowstacks.xyz/workflows/postiz-plan-a-week-of-social-posts) - From one brief, have an agent draft per-channel posts and queue a non-colliding weekly schedule in self-hosted Postiz. `✓ CI-verified`. Stack: Postiz. Replaces Buffer.
 - [LibreChat + Fable 5: Show It a Screenshot or a PDF](https://flowstacks.xyz/workflows/librechat-fable5-vision-chat) - Run a private, self-hosted ChatGPT-style app where you drop in an image or document and let Claude Fable 5 read it. `✓ CI-verified`. Stack: LibreChat.
 - [OpenMontage: run a full AI video pipeline with zero paid APIs](https://flowstacks.xyz/workflows/openmontage-free-video-pipeline) - Wire OpenMontage's scripting-to-composition pipeline using only free sources (Piper TTS for narration, Archive.org/NASA/Wikimedia for footage, Pexels for images) so you pay nothing for the orchestration layer, and validate the pipeline config before you run it. `✓ CI-verified`. Stack: OpenMontage.
@@ -259,6 +262,7 @@ The tools these workflows are built on. Maintainers: if your tool is listed and 
 - [Cognee](https://www.cognee.ai) - Used in 1 workflow.
 - [Context7](https://context7.com) - Used in 1 workflow.
 - [Crawl4AI](https://crawl4ai.com) - Used in 1 workflow.
+- [CiteRepair](https://citerepair.com/) - Used in 1 workflow.
 - [Cutwise](https://usecutwise.com/) - Used in 1 workflow.
 - [DeepWiki](https://deepwiki.com) - Used in 1 workflow.
 - [Docusaurus](https://docusaurus.io) - Used in 1 workflow.
@@ -272,6 +276,8 @@ The tools these workflows are built on. Maintainers: if your tool is listed and 
 - [Graphiti](https://github.com/getzep/graphiti) - Used in 1 workflow.
 - [Health Vietnam MCP](https://healthvietnam.com/en/ai-agent) - Used in 1 workflow.
 - [Hetzner VPS](https://hetzner.com) - Used in 1 workflow.
+- [imgs-ai](https://imgs-ai.com/) - Used in 1 workflow.
+- [Instaseer](https://www.instaseer.com/) - Used in 1 workflow.
 - [Invoice Chaser free sample](https://kitwisestudio.com/free/invoice-chaser/) - Used in 1 workflow.
 - [Khoj](https://khoj.dev) - Used in 1 workflow.
 - [Lead Scorer](https://lead-scorer.com/mcp-server) - Used in 1 workflow.
