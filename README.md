@@ -7,7 +7,7 @@
 
 # Awesome AI Workflows
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/) ![Recipes](https://img.shields.io/badge/recipes-155-8a5a44) ![CI-verified](https://img.shields.io/badge/CI--verified-142-2f855a) [![FlowStacks](https://img.shields.io/badge/browse-flowstacks.xyz-8a5a44)](https://flowstacks.xyz) [![r/WebAfterAI](https://img.shields.io/badge/r%2FWebAfterAI-11K%20online-FF4500?logo=reddit&logoColor=white)](https://reddit.com/r/WebAfterAI)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/) ![Recipes](https://img.shields.io/badge/recipes-158-8a5a44) ![CI-verified](https://img.shields.io/badge/CI--verified-145-2f855a) [![FlowStacks](https://img.shields.io/badge/browse-flowstacks.xyz-8a5a44)](https://flowstacks.xyz) [![r/WebAfterAI](https://img.shields.io/badge/r%2FWebAfterAI-11K%20online-FF4500?logo=reddit&logoColor=white)](https://reddit.com/r/WebAfterAI)
 
 <img src="assets/verify-demo.gif" alt="A recipe breaks upstream and the CI-verified badge drops automatically" width="82%" />
 
@@ -19,7 +19,7 @@ Like it? **Star the repo** so other builders can find workflows that actually st
 
 </div>
 
-A curated index of AI workflows that real builders actually run: agent harnesses, local-inference setups, RAG pipelines, coding-agent recipes, and automations. Most lists hand you code that worked _once_; every recipe here links to a page that shows whether it still works, and 142 of them are checked by CI on every change, not by hand.
+A curated index of AI workflows that real builders actually run: agent harnesses, local-inference setups, RAG pipelines, coding-agent recipes, and automations. Most lists hand you code that worked _once_; every recipe here links to a page that shows whether it still works, and 145 of them are checked by CI on every change, not by hand.
 
 Why "verified" is the whole point: AI recipes rot fast. Models change, flags break, packages move. A recipe that ran six months ago is a coin flip today. So we wire the deterministic parts of each recipe into CI, and when a step breaks, the badge drops.
 
@@ -139,6 +139,8 @@ Why "verified" is the whole point: AI recipes rot fast. Models change, flags bre
 
 ## Research
 
+- [TapGrid: Check a web search before spending API credits](https://flowstacks.xyz/workflows/tapgrid-web-search-cost-preflight) - Compare TapGrid’s published search price and input limits with a fixed research request before quoting or running it. `✓ CI-verified`. Stack: TapGrid.
+- [RouteMux: Compare published token rates before choosing a model](https://flowstacks.xyz/workflows/routemux-public-token-budget-shortlist) - Build a budget shortlist from the public USD feed for 10,000 input and 2,000 output tokens. `✓ CI-verified`. Stack: RouteMux.
 - [CiteRepair MCP: Validate an llms.txt draft](https://flowstacks.xyz/workflows/citerepair-mcp-validate-llms-txt-draft) - Read a sample citation gap and validate a draft with a placeholder rejection check. `✓ CI-verified`. Stack: CiteRepair.
 - [Instaseer: Check Instagram format counts before drafting a brief](https://flowstacks.xyz/workflows/instaseer-instagram-benchmark-format-check) - Recount the public 120-post benchmark and retain the source windows. `✓ CI-verified`. Stack: Instaseer.
 - [Health Vietnam MCP: Verify BMI calculations with synthetic inputs](https://flowstacks.xyz/workflows/health-vietnam-mcp-synthetic-bmi-methodology) - Check keyless MCP setup, adult BMI and energy-estimate arithmetic, and the corresponding methodology links on fictional data. `✓ CI-verified`. Stack: Health Vietnam MCP.
@@ -208,6 +210,7 @@ Why "verified" is the whole point: AI recipes rot fast. Models change, flags bre
 
 ## Content
 
+- [OneHop: Check a product still and first-frame video request](https://flowstacks.xyz/workflows/onehop-image-to-video-request-preflight) - Use the published Nano Banana 3 and Wan 3.0 contracts to plan a PNG still and a 720p first-frame clip. `✓ CI-verified`. Stack: OneHop.
 - [imgs-ai: Preflight a product shot before animating it](https://flowstacks.xyz/workflows/imgs-ai-product-shot-video-preflight) - Check still and video settings against the public model catalog before requesting quotes. `✓ CI-verified`. Stack: imgs-ai.
 - [Postiz: Plan and Schedule a Week of Social Posts](https://flowstacks.xyz/workflows/postiz-plan-a-week-of-social-posts) - From one brief, have an agent draft per-channel posts and queue a non-colliding weekly schedule in self-hosted Postiz. `✓ CI-verified`. Stack: Postiz. Replaces Buffer.
 - [LibreChat + Fable 5: Show It a Screenshot or a PDF](https://flowstacks.xyz/workflows/librechat-fable5-vision-chat) - Run a private, self-hosted ChatGPT-style app where you drop in an image or document and let Claude Fable 5 read it. `✓ CI-verified`. Stack: LibreChat.
@@ -295,6 +298,7 @@ The tools these workflows are built on. Maintainers: if your tool is listed and 
 - [NVIDIA Nemotron 3 Ultra](https://research.nvidia.com/labs/nemotron/Nemotron-3-Ultra/) - Used in 1 workflow.
 - [Obsidian Local REST API](https://github.com/coddingtonbear/obsidian-local-rest-api) - Used in 1 workflow.
 - [Oh My Design](https://github.com/3x-haust/oh-my-design) - Used in 1 workflow.
+- [OneHop](https://onehop.ai/) - Used in 1 workflow.
 - [OpenHands](https://docs.openhands.dev) - Used in 1 workflow.
 - [OpenMontage](https://github.com/calesthio/OpenMontage) - Used in 1 workflow.
 - [Orch8](https://orch8.io) - Used in 1 workflow.
@@ -306,6 +310,7 @@ The tools these workflows are built on. Maintainers: if your tool is listed and 
 - [promptfoo](https://promptfoo.dev) - Used in 1 workflow.
 - [ReMe](https://github.com/agentscope-ai/ReMe) - Used in 1 workflow.
 - [Repomix](https://repomix.com) - Used in 1 workflow.
+- [RouteMux](https://routemux.com/) - Used in 1 workflow.
 - [Sakana Fugu](https://sakana.ai/fugu/) - Used in 1 workflow.
 - [Scrapy](https://scrapy.org) - Used in 1 workflow.
 - [Shepherd](https://shepherd-agents.ai) - Used in 1 workflow.
@@ -314,6 +319,7 @@ The tools these workflows are built on. Maintainers: if your tool is listed and 
 - [STACK](https://getstack.run) - Used in 1 workflow.
 - [stem-notes](https://github.com/Shass27/stem-notes) - Used in 1 workflow.
 - [Substack](https://substack.com) - Used in 1 workflow.
+- [TapGrid](https://tapgrid.dev/) - Used in 1 workflow.
 - [Tectonic](https://tectonic-typesetting.github.io/) - Used in 1 workflow.
 - [Tencent Hy3](https://github.com/Tencent-Hunyuan/Hy3-preview) - Used in 1 workflow.
 - [tldraw](https://tldraw.dev) - Used in 1 workflow.
